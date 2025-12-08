@@ -1,28 +1,107 @@
-[00:00:24.893] Server  LOG      ✓ Ready in 16.8s
-[00:00:27.969] Server  LOG      ○ Compiling / ...
-[00:00:41.529] Server  ERROR    ⨯ ReferenceError: window is not defined
-[00:00:42.999] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:45.561] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:46.959] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:48.470] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:48.470] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:48.471] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:48.471] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:48.471] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765180608837}
-[00:03:26.922] Server  LOG      ✓ Compiled in 195ms
-[00:03:35.694] Server  LOG      ✓ Compiled in 165ms
-[00:11:31.472] Server  LOG      ✓ Compiled in 806ms
-[00:11:32.473] Browser ERROR   ./app/page.tsx:144:11
+[00:01:50.523] Server  LOG      ✓ Ready in 64.4s
+[00:01:53.705] Server  LOG      ○ Compiling / ...
+[00:02:28.000] Server  ERROR    ⨯ ReferenceError: window is not defined
+[00:02:29.721] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:32.537] Server  LOG      ○ Compiling /_not-found/page ...
+[00:02:39.822] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:02:40.837] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:02:47.111] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:02:47.111] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:47.111] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:47.111] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765206034581}
+[00:02:47.285] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/apecicon/search.png" "received" null
+[00:02:47.540] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:05:26.979] Server  LOG      ✓ Compiled in 323ms
+[00:05:28.326] Browser ERROR   ./components/trip-card.tsx:123:1
 Parsing ecmascript source code failed
-  142 |         {/* ✅ Stats */}
-  143 |        interface StatCardProps {
-> 144 |   imageSrc: string;
-      |           ^
-  145 |   label: string;
-  146 |   value: string;
-  147 |   change?: string;
+  121 |     </div>
+  122 |   );
+> 123 | }
+      | ^
+  124 |
 
-Expected '</', got ':'
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+
+Import traces:
+  Client Component Browser:
+    ./components/trip-card.tsx [Client Component Browser]
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/trip-card.tsx [Client Component SSR]
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:41.888] Server  LOG      ✓ Compiled in 160ms
+[00:07:36.394] Server  LOG      ✓ Compiled in 138ms
+[00:07:39.047] Server  LOG      ✓ Compiled in 240ms
+[00:07:47.827] Server  LOG      ✓ Compiled in 134ms
+[00:07:50.766] Server  LOG      ✓ Compiled in 99ms
+[00:08:12.185] Server  LOG      ✓ Compiled in 142ms
+[00:08:33.136] Server  LOG      ✓ Compiled in 80ms
+[00:09:04.088] Server  LOG      ✓ Compiled in 85ms
+[00:09:07.144] Server  LOG      ✓ Compiled in 93ms
+[00:09:08.901] Server  LOG      ✓ Compiled in 85ms
+[00:09:24.445] Server  LOG      ✓ Compiled in 103ms
+[00:09:25.927] Server  LOG      ✓ Compiled in 73ms
+[00:09:51.306] Server  LOG      ✓ Compiled in 102ms
+[00:10:08.779] Server  LOG      ✓ Compiled in 92ms
+[00:10:45.141] Server  LOG      ✓ Compiled in 176ms
+[00:10:46.287] Server  LOG      ✓ Compiled in 137ms
+[00:11:53.320] Server  LOG      ✓ Compiled in 125ms
+[00:11:55.303] Server  LOG      ✓ Compiled in 231ms
+[00:11:58.229] Server  LOG      ✓ Compiled in 231ms
+[00:12:05.247] Server  LOG      ✓ Compiled in 75ms
+[00:12:07.118] Server  LOG      ✓ Compiled in 138ms
+[00:12:08.410] Server  LOG      ✓ Compiled in 97ms
+[00:12:11.201] Server  LOG      ✓ Compiled in 253ms
+[00:12:48.015] Server  LOG      ✓ Compiled in 72ms
+[00:12:49.225] Server  LOG      ✓ Compiled in 116ms
+[00:12:50.695] Server  LOG      ✓ Compiled in 100ms
+[00:12:52.718] Server  LOG      ✓ Compiled in 117ms
+[00:17:07.196] Server  LOG      ✓ Compiled in 142ms
+[00:18:44.679] Server  LOG      ✓ Compiled in 74ms
+[00:29:11.352] Server  LOG      ✓ Compiled in 100ms
+[00:29:12.326] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Dashboard`.
+[00:29:14.476] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:29:14.496] Server  LOG      ✓ Compiled in 511ms
+[00:29:16.108] Server  ERROR    ⨯ ReferenceError: window is not defined
+[00:29:16.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765207623933}
+[00:29:19.798] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:29:21.496] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:29:21.496] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:29:21.496] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:29:21.496] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:29:21.496] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:29:21.496] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765207630398}
+[00:30:59.892] Server  LOG      ✓ Compiled in 116ms
+[00:31:21.473] Server  LOG      ✓ Compiled in 86ms
+[00:31:32.793] Server  LOG      ✓ Compiled in 104ms
+[00:32:11.739] Server  LOG      ✓ Compiled in 91ms
+[00:38:22.903] Server  LOG      ✓ Compiled in 103ms
+[00:40:16.728] Server  LOG      ✓ Compiled in 257ms
+[00:41:08.961] Server  LOG      ✓ Compiled in 81ms
+[00:41:12.315] Server  LOG      ✓ Compiled in 68ms
+[00:41:15.163] Server  LOG      ✓ Compiled in 237ms
+[00:41:16.944] Server  LOG      ✓ Compiled in 122ms
+[00:41:20.934] Server  LOG      ✓ Compiled in 113ms
+[00:42:32.214] Server  LOG      ✓ Compiled in 88ms
+[00:42:44.178] Server  LOG      ✓ Compiled in 101ms
+[00:42:47.541] Server  LOG      ✓ Compiled in 139ms
+[00:42:52.668] Server  LOG      ✓ Compiled in 132ms
+[00:42:52.777] Browser ERROR   ./app/page.tsx:19:77
+Parsing ecmascript source code failed
+  17 | // Stat images (UPDATED)
+  18 | import Frame1321316657_2 from "@/public/Frame1321316657 (2).svg";            // Total Trips Today
+> 19 | import VerifyIcon from "@/public/apexicon/verify.svg";                      /import Frame1321316657_1 from "@/public/Frame 1321316657 (1).svg";          
+     |                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  20 | import Frame1321316657_2B from "@/public/Frame 1321316657(2).svg";           
+  21 |
+  22 | function StatCard({ imageSrc, label, value, change, changeType }) {
+
+Unknown regular expression flags.
 
 Import traces:
   Client Component Browser:
@@ -32,57 +111,230 @@ Import traces:
   Client Component SSR:
     ./app/page.tsx [Client Component SSR]
     ./app/page.tsx [Server Component]
-[00:13:16.663] Server  LOG      ✓ Compiled in 947ms
-[00:19:35.465] Server  LOG      ✓ Compiled in 58.3s
-[00:20:09.492] Server  LOG      ✓ Compiled in 254ms
-[00:30:29.376] Server  LOG      ✓ Compiled in 20.7s
-[00:35:05.460] Server  ERROR    ⨯ ReferenceError: window is not defined
-[00:35:10.617] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:35:13.218] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:35:13.218] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:35:13.218] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765182675251}
-[00:35:13.218] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:35:13.218] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:35:14.115] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:35:14.115] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:38:04.866] Server  LOG      ✓ Compiled in 1364ms
-[00:50:55.955] Server  LOG      ✓ Compiled in 13.5s
-[00:50:59.568] Server  ERROR    ⨯ ReferenceError: window is not defined
-[00:51:03.641] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:51:06.447] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:51:06.447] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:51:06.447] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765183627144}
-[00:51:06.996] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:51:06.996] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:51:06.996] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:51:07.155] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:55:52.168] Server  LOG      ✓ Compiled in 510ms
-[00:55:58.734] Server  LOG      ✓ Compiled in 78ms
-[00:56:06.076] Server  LOG      ✓ Compiled in 93ms
-[00:56:09.052] Server  LOG      ✓ Compiled in 142ms
-[01:05:56.029] Server  LOG      ✓ Compiled in 35.7s
-[01:06:30.585] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/apecicon/search.png" "received" null
-[01:14:40.446] Server  LOG      ✓ Compiled in 29s
-[01:14:57.466] Server  ERROR    ⨯ ReferenceError: window is not defined
-[01:15:01.046] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/apecicon/search.png" "received" null
-[01:15:40.699] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:16:09.176] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:16:09.176] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:16:09.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765185120079}
-[01:16:09.176] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:16:09.177] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:16:12.314] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:16:12.554] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:16:36.521] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/apecicon/search.png" "received" null
-[01:22:45.481] Server  LOG      ✓ Compiled in 20.9s
-[01:22:47.838] Server  ERROR    ⨯ ReferenceError: window is not defined
-[01:22:53.590] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[01:22:58.894] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[01:22:58.894] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[01:22:58.894] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765185540583}
-[01:23:00.822] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:23:01.101] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:23:01.321] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/apecicon/search.png" "received" null
-[01:23:01.326] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:23:01.326] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[01:23:42.550] Server  LOG      ✓ Compiled in 456ms
+[00:42:55.040] Server  LOG      ✓ Compiled in 91ms
+[00:42:55.141] Browser ERROR   ./app/page.tsx:19:77
+Parsing ecmascript source code failed
+  17 | // Stat images (UPDATED)
+  18 | import Frame1321316657_2 from "@/public/Frame1321316657 (2).svg";            // Total Trips Today
+> 19 | import VerifyIcon from "@/public/apexicon/verify.svg";                      /
+     |                                                                             ^
+  20 | import Frame1321316657_1 from "@/public/Frame 1321316657 (1).svg";          
+  21 | import Frame1321316657_2B from "@/public/Frame 1321316657(2).svg";           
+  22 |
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:43:01.970] Server  LOG      ✓ Compiled in 99ms
+[00:43:06.661] Server  LOG      ✓ Compiled in 83ms
+[00:43:14.314] Server  LOG      ✓ Compiled in 117ms
+[00:45:27.527] Server  LOG      ✓ Compiled in 99ms
+[00:45:27.630] Browser ERROR   ./app/page.tsx:17:62
+Parsing ecmascript source code failed
+  15 |
+  16 | import Frame1321316657_2 from "@/public/Frame1321316657 (2).svg";            
+> 17 | import VerifyIcon from "@/public/apexicon/verify.svg";       /home/user/ApeExpress/public/apecicon/Vector.png               
+     |                                                              ^^^^^^^^^^
+  18 | import Frame1321316657_1 from "@/public/Frame 1321316657 (1).svg";          
+  19 | import Frame1321316657_2B from "@/public/Frame 1321316657(2).svg";           
+  20 |
+
+Unknown regular expression flags.
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:45:50.624] Server  LOG      ✓ Compiled in 74ms
+[00:45:50.726] Browser ERROR   ./app/page.tsx:17:62
+Parsing ecmascript source code failed
+  15 |
+  16 | import Frame1321316657_2 from "@/public/Frame1321316657 (2).svg";            
+> 17 | import VerifyIcon from "@/public/apexicon/verify.svg";       public/apecicon/Vector.png               
+     |                                                              ^^^^^^
+  18 | import Frame1321316657_1 from "@/public/Frame 1321316657 (1).svg";          
+  19 | import Frame1321316657_2B from "@/public/Frame 1321316657(2).svg";           
+  20 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:46:45.831] Server  LOG      ✓ Compiled in 127ms
+[00:46:45.994] Browser ERROR   uncaughtError: Error: Image with src "public/apecicon/Vector.png  " cannot end with a space or control character. Use src.trimEnd() to remove it or encodeURIComponent(src) to keep it.
+[00:47:06.528] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:47:06.610] Server  LOG      ✓ Compiled in 112ms
+[00:47:07.516] Server  ERROR    ⨯ ReferenceError: window is not defined
+[00:47:07.543] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765208695757}
+[00:47:08.489] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:09.491] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:47:09.491] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:47:09.491] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:47:09.491] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765208697878}
+[00:47:12.586] Server  LOG      ✓ Compiled in 139ms
+[00:47:12.787] Browser ERROR   uncaughtError: Error: Image with src "public/apecicon/Vector.png  " cannot end with a space or control character. Use src.trimEnd() to remove it or encodeURIComponent(src) to keep it.
+[00:49:20.904] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:49:20.916] Server  LOG      ✓ Compiled in 106ms
+[00:49:21.872] Server  ERROR    ⨯ ReferenceError: window is not defined
+[00:49:21.926] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765208830153}
+[00:49:22.676] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:23.327] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:49:23.327] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:49:23.327] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765208832063}
+[00:49:23.327] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:49:23.327] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:49:23.327] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:49:24.325] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:52:15.051] Server  LOG      ✓ Compiled in 220ms
+[00:52:29.070] Server  ERROR    ⨯ ReferenceError: window is not defined
+[00:52:29.721] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:30.264] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:52:30.264] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:52:30.264] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765209019057}
+[00:52:30.264] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:52:30.264] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:52:30.264] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:52:30.264] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:58:02.813] Server  LOG      ✓ Compiled in 72ms
+[01:00:15.960] Server  LOG      ✓ Compiled in 82ms
+[01:02:25.706] Server  LOG      ✓ Compiled in 109ms
+[01:02:45.443] Server  ERROR    ⨯ ReferenceError: window is not defined
+[01:02:46.397] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:02:47.383] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:02:47.383] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:02:47.383] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:02:47.383] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765209635802}
+[01:02:47.538] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:02:47.538] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:02:47.538] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:04:01.943] Server  LOG      ✓ Compiled in 594ms
+[01:04:21.064] Server  LOG      ✓ Compiled in 104ms
+[01:04:59.023] Server  LOG      ✓ Compiled in 178ms
+[01:07:08.735] Server  LOG      ✓ Compiled in 262ms
+[01:07:22.021] Server  ERROR    ⨯ ReferenceError: window is not defined
+[01:07:22.959] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:07:23.934] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:07:23.934] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:07:23.934] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:07:23.934] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765209912358}
+[01:07:23.934] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:07:23.934] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:07:23.934] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:07:35.739] Server  LOG      ✓ Compiled in 145ms
+[01:13:01.846] Server  LOG      ✓ Compiled in 308ms
+[01:16:15.823] Server  LOG      ✓ Compiled in 378ms
+[01:16:20.620] Server  ERROR    ⨯ ReferenceError: window is not defined
+[01:16:21.438] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:16:22.422] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:16:22.422] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:16:22.422] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:16:22.422] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765210450808}
+[01:16:22.422] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:16:22.422] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:16:22.574] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:17:18.227] Server  LOG      ✓ Compiled in 230ms
+[01:17:30.166] Server  LOG      ✓ Compiled in 111ms
+[01:17:31.722] Server  LOG      ✓ Compiled in 86ms
+[01:17:40.829] Server  LOG      ✓ Compiled in 86ms
+[01:17:42.180] Server  LOG      ✓ Compiled in 139ms
+[01:20:14.377] Server  LOG      ✓ Compiled in 103ms
+[01:20:52.465] Server  LOG      ✓ Compiled in 95ms
+[01:20:53.325] Browser ERROR   ./app/page.tsx:133:22
+Parsing ecmascript source code failed
+  131 |
+  132 |           {/* Overlay TripCard panel */}
+> 133 |           <div classN">
+      |                      ^^
+  134 |             <div className="flex items-center justify-between mb-3">
+  135 |               <h2 className="text-base font-semibold flex items-center gap-2">
+  136 |                 <span>Live Trips</span>
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[01:21:04.199] Server  LOG      ✓ Compiled in 108ms
+[01:23:23.212] Server  LOG      ✓ Compiled in 228ms
+[01:24:14.087] Server  LOG      ✓ Compiled in 98ms
+[01:24:14.194] Browser ERROR   ./app/page.tsx:108:73
+Parsing ecmascript source code failed
+  106 |           <div className="flex items-center gap-2 ml-1">
+  107 |             <button className="flex items-center justify-center w-8 h-8 rounded-md hover:bg-gray-100">
+> 108 |               <Image src={NotificationIcon} alt="Notification" width={} height={18} />
+      |                                                                         ^^^^^^
+  109 |             </button>
+  110 |
+  111 |             <div className="w-8 h-8 rounded-full bg-red-200 flex items-center justify-center font-semibold text-[14px]">
+
+Expected '</', got 'height'
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[01:24:17.057] Browser WARN    Image with src "/_next/static/media/Notification Container.23a41c27.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:24:21.027] Server  LOG      ✓ Compiled in 130ms
+[01:24:24.123] Server  LOG      ✓ Compiled in 120ms
+[01:25:47.494] Server  LOG      ✓ Compiled in 218ms
+[01:26:29.645] Server  LOG      ✓ Compiled in 109ms
+[01:26:33.420] Server  LOG      ✓ Compiled in 92ms
+[01:27:01.246] Server  LOG      ✓ Compiled in 95ms
+[01:27:03.787] Server  LOG      ✓ Compiled in 110ms
+[01:27:05.895] Server  LOG      ✓ Compiled in 103ms
+[01:27:09.069] Server  LOG      ✓ Compiled in 83ms
+[01:27:15.775] Server  ERROR    ⨯ ReferenceError: window is not defined
+[01:27:16.803] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:27:17.857] Browser WARN    Image with src "/_next/static/media/ApeMenuItem.30a1720d.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:27:17.857] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:27:17.857] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:27:17.857] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765211106307}
+[01:27:17.857] Browser WARN    Image with src "/apecar.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:27:17.857] Browser WARN    Image with src "/apecicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:27:17.973] Browser WARN    Image with src "/apexicon/Vector.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:28:43.608] Server  LOG      ✓ Compiled in 106ms
+[01:28:59.865] Server  LOG      ✓ Compiled in 85ms
+[01:29:08.334] Server  LOG      ✓ Compiled in 78ms
+[01:29:11.748] Server  LOG      ✓ Compiled in 86ms
+[01:29:28.663] Server  LOG      ✓ Compiled in 115ms
+[01:29:29.862] Server  LOG      ✓ Compiled in 98ms
+[01:29:32.606] Server  LOG      ✓ Compiled in 168ms
+[01:30:26.372] Server  LOG      ✓ Compiled in 85ms
+[01:30:44.606] Server  LOG      ✓ Compiled in 102ms
+[01:31:24.444] Server  LOG      ✓ Compiled in 101ms
+[01:31:25.676] Server  LOG      ✓ Compiled in 92ms
+[01:31:29.715] Server  LOG      ✓ Compiled in 85ms
+[01:31:30.918] Server  LOG      ✓ Compiled in 119ms
+[01:31:39.466] Server  LOG      ✓ Compiled in 85ms
+[01:31:59.918] Server  LOG      ✓ Compiled in 67ms
+[01:32:04.145] Server  LOG      ✓ Compiled in 88ms
+[01:32:07.673] Server  LOG      ✓ Compiled in 92ms
+[01:32:09.267] Server  LOG      ✓ Compiled in 96ms
+[01:32:13.040] Server  LOG      ✓ Compiled in 97ms
+[01:33:49.022] Server  LOG      ✓ Compiled in 224ms

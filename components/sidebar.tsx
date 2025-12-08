@@ -8,7 +8,7 @@ import LiveTripsIcon from "@/public/Vector.png"
 export default function Sidebar() {
   return (
     <aside
-      className="w-[260px] bg-gradient-to-b from-red-800 to-red-900 flex flex-col"
+      className="w-[260px] rounded-2xl bg-gradient-to-b from-red-800 to-red-900 flex flex-col"
       style={{
         fontFamily: "var(--Typography-font-family-Lato, Lato)",
         fontSize: "14px",
@@ -83,6 +83,8 @@ export default function Sidebar() {
           <span>Dispute Resolution</span>
         </div>
       </div>
+
+       <div className="border-t border-white/20 my-2 mx-3"></div>
 
       {/* Settings */}
       <Link href="/settings" className="flex items-center gap-2 px-5 py-[6px] hover:bg-white/5">
