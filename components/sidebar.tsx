@@ -1,76 +1,100 @@
-import { Users, LogOut } from "lucide-react"
+import { LogOut, Settings } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 
-import ApeMenuItem from "@/public/ApeMenuItem.png"      // Logo
-import LiveTripsIcon from "@/public/Vector.png"         // Live Trips icon
+import ApeMenuItem from "@/public/ApeMenuItem.png"     
+import LiveTripsIcon from "@/public/Vector.png"        
 
 export default function Sidebar() {
   return (
-    <aside className="w-60 bg-gradient-to-b from-red-700 to-red-900 text-primary-foreground border-r border-border flex flex-col">
-
+    <aside
+      className="w-[260px] bg-gradient-to-b from-red-800 to-red-900 flex flex-col"
+      style={{
+        fontFamily: "var(--Typography-font-family-Lato, Lato)",
+        fontSize: "14px",
+        lineHeight: "22px",
+        fontWeight: 400,
+        color: "var(--Red-red-200, #F48A90)"
+      }}
+    >
       {/* Logo */}
-      <div className="p-3 flex items-center justify-center">
+      <div className="px-4 pt-4 pb-2 flex justify-center">
         <Image 
           src={ApeMenuItem} 
           alt="Ape Menu Item" 
-          width={180} 
-          height={80} 
-          className="rounded-md"
+          width={150} 
+          height={50} 
         />
       </div>
 
-      {/* Overview Section */}
-      <div className="px-4 py-2 border-b border-primary-foreground/20">
-        <Link href="/" className="text-sm text-gray-200">
-          Overview
-        </Link>
-      </div>
+      {/* Overview */}
+      <p className="px-5 opacity-90">
+        Overview
+      </p>
 
-      {/* Overview Items */}
-      <div className="px-2">
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
-          <Image src={LiveTripsIcon} alt="Live Trips Icon" width={18} height={18} />
-          <span className="text-sm font-medium">Live Trips</span>
+      {/* Menu */}
+      <div className="mt-1 px-3 space-y-[4px]">
+        {/* Active */}
+        <div className="flex items-center justify-between px-3 py-[6px] rounded-md bg-white/10">
+          <div className="flex items-center gap-2">
+            <Image src={LiveTripsIcon} alt="Live Trips" width={16} height={16} />
+            <span>Live Trips</span>
+          </div>
+          <span>&gt;</span>
         </div>
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-          <Image src="/trip.png" alt="Alerts & Notification Icon" width={18} height={18} />
-          <span className="text-sm font-medium">Alerts & Notification</span>
-        </div>
-        <p className="text-xs text-gray-200 px-3 mt-1">Application & Request</p>
-      </div>
 
-      {/* Application & Request Section */}
-      <div className="px-2">
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-          <Image src="/apexicon/Group.png" alt="Driver Application Icon" width={18} height={18} />
-          <span className="text-sm font-medium">Driver Application</span>
-        </div>
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-          <Image src="/apexicon/Vector.png" alt="Curfew & Pass Icon" width={18} height={18} />
-          <span className="text-sm font-medium">Curfew & Pass Request</span>
+        {/* Normal */}
+        <div className="flex items-center gap-2 px-3 py-[6px] rounded-md hover:bg-white/5">
+          <Image src="/trip.png" alt="Alerts" width={16} height={16} />
+          <span>Alerts & Notifications</span>
         </div>
       </div>
 
-      {/* User Management Section */}
-      <p className="text-xs text-gray-200 px-3 mt-2">User Management</p>
-      <div className="px-2">
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-          <Image src="/apexicon/request.png" alt="User & Driver Icon" width={18} height={18} />
-          <span className="text-sm font-medium">User & Driver</span>
+      {/* Section */}
+      <p className="mt-3 px-5 opacity-90">
+        Applications & Requests
+      </p>
+
+      <div className="px-3 mt-1 space-y-[4px]">
+        <div className="flex items-center gap-2 px-3 py-[6px] rounded-md hover:bg-white/5">
+          <Image src="/apexicon/Group.png" alt="Driver Application" width={16} height={16} />
+          <span>Driver Applications</span>
         </div>
-        <div className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-          <Image src="/apexicon/report.png" alt="Discount Resolution Icon" width={18} height={18} />
-          <span className="text-sm font-medium">Dispute Resolution</span>
+
+        <div className="flex items-center gap-2 px-3 py-[6px] rounded-md hover:bg-white/5">
+          <Image src="/apexicon/Vector.png" alt="Curfew" width={16} height={16} />
+          <span>Curfew Pass Requests</span>
         </div>
       </div>
 
-      {/* Logout */}
-      <Link href="#" className="mt-auto flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-primary-foreground/10 transition-colors">
-        <LogOut className="w-4 h-4" />
-        <span className="text-sm font-medium">Logout</span>
+      {/* User Section */}
+      <p className="mt-3 px-5 opacity-90">
+        User Management
+      </p>
+
+      <div className="px-3 mt-1 space-y-[4px] flex-1">
+        <div className="flex items-center gap-2 px-3 py-[6px] rounded-md hover:bg-white/5">
+          <Image src="/apexicon/request.png" alt="Users" width={16} height={16} />
+          <span>Users & Drivers</span>
+        </div>
+
+        <div className="flex items-center gap-2 px-3 py-[6px] rounded-md hover:bg-white/5">
+          <Image src="/apexicon/report.png" alt="Disputes" width={16} height={16} />
+          <span>Dispute Resolution</span>
+        </div>
+      </div>
+
+      {/* Settings */}
+      <Link href="/settings" className="flex items-center gap-2 px-5 py-[6px] hover:bg-white/5">
+        <Settings className="w-4 h-4" />
+        <span>Settings</span>
       </Link>
 
+      {/* Logout */}
+      <Link href="#" className="flex items-center gap-2 px-5 py-[6px] mb-3 hover:bg-white/5">
+        <LogOut className="w-4 h-4" />
+        <span>Logout</span>
+      </Link>
     </aside>
   )
 }

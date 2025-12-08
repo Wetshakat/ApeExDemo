@@ -4,16 +4,18 @@ import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+
 import Sidebar from "@/components/sidebar";
 import StatCard from "@/components/stat-card";
 import TripCard from "@/components/trip-card";
-import { Input } from "@/components/ui/input";
 import MapView from "@/components/map-view";
 
-import DashboardIcon from "@/public/Dashboard Icon.png";
+// Icons
+import DashboardIcon from "@/public/Dashboard Icon.svg";
+import SearchIcon from "@/public/Search Icon.svg";
 import NotificationIcon from "@/public/Notification Container.png";
 
-// Custom images for stat cards
+// Stat images
 import TotalTripsImg from "@/public/Frame 1321316657.png";
 import TotalActiveTripsImg from "@/public/Frame 1321316657 (1).png";
 import RevenueTodayImg from "@/public/Frame 1321316657 (2).png";
@@ -34,7 +36,7 @@ export default function Dashboard() {
       rating: 4.3,
       phone: "+234 804 852 0295",
       latitude: 9.0723,
-      longitude: 7.4910,
+      longitude: 7.491,
     },
     {
       id: 2,
@@ -46,7 +48,7 @@ export default function Dashboard() {
       time: "28min",
       rating: 4.3,
       phone: "+234 804 852 0295",
-      latitude: 9.0810,
+      latitude: 9.081,
       longitude: 7.4925,
     },
     {
@@ -59,7 +61,7 @@ export default function Dashboard() {
       time: "20min",
       rating: 4.3,
       phone: "+234 804 852 0295",
-      latitude: 9.0790,
+      latitude: 9.079,
       longitude: 7.4905,
     },
   ];
@@ -69,25 +71,75 @@ export default function Dashboard() {
       <Sidebar />
 
       <main className="flex-1 overflow-auto p-4 md:p-6">
-        {/* Header */}
-        <div className="flex items-center justify-between bg-white p-2 rounded mb-4">
+        {/* ✅ Header */}
+        <div className="flex items-center bg-white px-3 py-2 rounded-md mb-3 gap-2">
+          {/* Left */}
           <div className="flex items-center gap-2 flex-shrink-0">
-            <Image src={DashboardIcon} alt="Dashboard Icon" width={40} height={40} />
-            <h1 className="text-lg md:text-xl font-semibold whitespace-nowrap">Live Trips Monitoring</h1>
+            <Image src={DashboardIcon} alt="Dashboard" width={24} height={24} />
+
+            <h1
+              className="whitespace-nowrap"
+              style={{
+                color: "var(--Black-Black-8, #2A2A2A)",
+                fontFamily: "var(--Typography-font-family-Urbanist, Urbanist)",
+                fontSize: "24px",
+                fontWeight: 600,
+                lineHeight: "31px",
+              }}
+            >
+              Live Trips Monitoring
+            </h1>
           </div>
 
-          <div className="flex items-center gap-2 w-full max-w-2xl ml-4">
-            <Input type="search" placeholder="Search..." className="w-full" />
-            <button className="flex items-center justify-center p-1">
-              <Image src={NotificationIcon} alt="Notification" width={40} height={40} />
+          {/* Search */}
+          <div className="flex items-center flex-1 max-w-[480px] ml-2 bg-gray-100 rounded-md px-2 py-1.5">
+            <Image
+              src={SearchIcon}
+              alt="Search"
+              width={16}
+              height={16}
+              className="mr-2 opacity-60"
+            />
+
+            <input
+              type="search"
+              placeholder="Search by driver name, email, phone, or vehicle plate number"
+              className="w-full bg-transparent outline-none border-0 placeholder:opacity-80"
+              style={{
+                color: "var(--Black-Black-3, #ABABAB)",
+                fontFamily: "var(--Typography-font-family-Lato, Lato)",
+                fontSize: "14px",
+                fontWeight: 400,
+                lineHeight: "22px",
+              }}
+            />
+          </div>
+
+          {/* Right */}
+          <div className="flex items-center gap-2 ml-1">
+            <button className="flex items-center justify-center w-8 h-8 rounded-md hover:bg-gray-100">
+              <Image
+                src={NotificationIcon}
+                alt="Notification"
+                width={18}
+                height={18}
+              />
             </button>
-            <div className="w-8 h-8 rounded-full bg-red-300 flex items-center justify-center text-sm font-semibold">
-              
+
+            <div
+              className="w-8 h-8 rounded-full bg-red-200 flex items-center justify-center"
+              style={{
+                fontFamily: "var(--Typography-font-family-Lato, Lato)",
+                fontSize: "14px",
+                fontWeight: 600,
+              }}
+            >
+              CJ
             </div>
           </div>
         </div>
 
-        {/* Stats Grid */}
+        {/* ✅ Stats */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
           <StatCard imageSrc={TotalTripsImg.src} label="Total Trips Today" value="21,325" change="+12.3%" changeType="positive" />
           <StatCard imageSrc={TotalActiveTripsImg.src} label="Total Active Trips" value="1,201" change="+5.1%" changeType="positive" />
@@ -95,27 +147,29 @@ export default function Dashboard() {
           <StatCard imageSrc={AverageTripTimeImg.src} label="Average Trip Time" value="27 min" change="-2.3%" changeType="negative" />
         </div>
 
-        {/* Content Grid */}
+        {/* ✅ Main Content */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-          {/* Trips List */}
+          {/* Trips */}
           <div className="lg:col-span-1">
             <div className="bg-card rounded-lg border border-border p-3">
               <div className="flex items-center justify-between p-3 mb-2">
-  <h2 className="text-base font-semibold flex items-center gap-2">
-    <span>Live Trips</span>
-    <span className="text-xs bg-red-400 text-white px-2 py-0.5 rounded">261</span>
-  </h2>
+                <h2 className="text-base font-semibold flex items-center gap-2">
+                  <span>Live Trips</span>
+                  <span className="text-xs bg-red-400 text-white px-2 py-0.5 rounded">
+                    261
+                  </span>
+                </h2>
 
-  <button className="border px-3 py-1 rounded-lg text-xs flex items-center gap-2 hover:bg-gray-100">
-    <Image
-      src="/apecicon/Vector.png"
-      alt="filter"
-      width={14}
-      height={14}
-    />
-    Filter
-  </button>
-</div>
+                <button className="border px-3 py-1 rounded-lg text-xs flex items-center gap-2 hover:bg-gray-100">
+                  <Image
+                    src="/apecicon/Vector.png"
+                    alt="filter"
+                    width={14}
+                    height={14}
+                  />
+                  Filter
+                </button>
+              </div>
 
               <div className="space-y-1 max-h-96 overflow-y-auto">
                 {trips.map((trip, idx) => (
@@ -130,17 +184,21 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Map & Trip Details */}
+          {/* Map + Details */}
           <div className="lg:col-span-2 space-y-3">
             <div className="bg-card rounded-lg border border-border overflow-hidden h-96">
               <MapView trips={[trips[selectedTrip]]} />
             </div>
+
             <div className="bg-card rounded-lg border border-border p-3">
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-sm text-muted-foreground">Passenger</p>
-                  <p className="font-semibold">{trips[selectedTrip].passenger}</p>
+                  <p className="font-semibold">
+                    {trips[selectedTrip].passenger}
+                  </p>
                 </div>
+
                 <Link href={`/trip/${trips[selectedTrip].id}`}>
                   <button className="bg-primary text-primary-foreground px-3 py-1.5 rounded-lg text-sm font-medium hover:opacity-90 flex items-center gap-1.5">
                     View Details
