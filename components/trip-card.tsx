@@ -4,26 +4,41 @@ export default function TripCard({ trip, isSelected, onClick }) {
   return (
     <div
       className={`w-full max-w-md mx-auto bg-white rounded-2xl shadow p-4 py-5 space-y-4 border ${
-        isSelected ? "border-red-500" : ""
+        isSelected ? "" : ""
       }`}
       onClick={onClick}
     >
       {/* Header */}
-      <div className="flex items-center text-sm px-1 font-semibold gap-2">
-        <div className="flex items-center gap-2">
-          <span>Abule-egba</span>
-        </div>
+     <div
+  className="
+    flex 
+    items-center 
+    text-sm 
+    font-semibold 
+    gap-2 
+    px-1
+  "
+  style={{
+    width: "252px",
+    height: "24px",
+    opacity: 1,
+  }}
+>
+  <div className="flex items-center gap-2">
+    <span>Abule-egba</span>
+  </div>
 
-        <div className="flex items-center gap-0">
-          <Image src="/Trip Arrow Icon.png" alt="arrow" width={28} height={28} />
-        </div>
+  <div className="flex items-center gap-0">
+    <Image src="/Trip Arrow Icon.png" alt="arrow" width={28} height={28} />
+  </div>
 
-        <span className="whitespace-nowrap -ml-1">Lekki</span>
+  <span className="whitespace-nowrap -ml-1">Lekki</span>
 
-        <button className="hover:opacity-80 px-8">
-          <Image src="/More Button.png" alt="more" width={24} height={24} />
-        </button>
-      </div>
+  <button className="hover:opacity-80 px-8">
+    <Image src="/More Button.png" alt="more" width={24} height={24} />
+  </button>
+</div>
+
 
       {/* Car Progress */}
       <div className="relative w-full h-10 flex items-center">
